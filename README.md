@@ -16,11 +16,10 @@ I'm studying Computer Applications at ISM Patna College and developing my skills
 | Project | What it explores | Tools / format |
 | --- | --- | --- |
 | [ExactKB](https://github.com/pravik-dev/exactkb) | Browser-based photo and signature compression for size-limited forms | HTML, CSS, JavaScript, Canvas |
-| [NagarSeva AI](https://github.com/pravik-dev/nagarseva-ai) | A civic reporting prototype with media analysis, a dashboard and a leaderboard | React, TypeScript, Express, Gemini |
 | [Retail Sales Dashboard](https://github.com/pravik-dev/retail-sales-excel-dashboard) | Retail sales, product performance and customer trends | Excel, PivotTables, charts, slicers |
 | [KPT Bias Calibration](https://github.com/pravik-dev/zomathon-kpt-bias-calibration) | A hackathon proposal to adjust merchant-reported kitchen preparation times | Simulation report and presentation |
 
-The KPT project reports an approximately **68% reduction in rider idle time in a simulation**; it is not a production performance claim. NagarSeva AI is a hackathon prototype with sample data and fallback behavior.
+The KPT project reports an approximately **68% reduction in rider idle time in a simulation**; it is not a production performance claim.
 
 ## Skills I'm developing
 
@@ -34,7 +33,10 @@ The KPT project reports an approximately **68% reduction in rider idle time in a
 ## Hackathon projects
 
 - **Zomathon — Coding Ninjas × Zomato (Eternal):** merchant-bias calibration proposal for Kitchen Prep Time.
-- **Vibe2Ship 2026 — Google for Developers × Coding Ninjas:** NagarSeva AI civic reporting prototype.
+
+### Additional hackathon experiment
+
+[NagarSeva AI](https://github.com/pravik-dev/nagarseva-ai) was a civic reporting prototype for **Vibe2Ship 2026 — Google for Developers × Coding Ninjas**. Its implementation was generated using Gemini AI; my contribution was limited to a few UI ideas. I include it as an AI-assisted hackathon experiment, not as evidence of independent full-stack development.
 
 ## Connect
 
